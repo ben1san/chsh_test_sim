@@ -1,0 +1,11 @@
+[project]
+name = "chsh-test-sim"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.5.1",
+    "qiskit>=2.5.0",
+    "qiskit-aer>=0.17.2",
+]
